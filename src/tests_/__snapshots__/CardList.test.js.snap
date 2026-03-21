@@ -1,0 +1,38 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`snapshot - data loaded 1`] = `
+<DocumentFragment>
+  <ul>
+    <li>
+      A
+    </li>
+    <li>
+      B
+    </li>
+  </ul>
+</DocumentFragment>
+`;
+
+exports[`snapshot - empty state 1`] = `
+<DocumentFragment>
+  <p>
+    No data available
+  </p>
+</DocumentFragment>
+`;
+
+exports[`snapshot - error state 1`] = `
+<DocumentFragment>
+  <p>
+    Error occurred
+  </p>
+</DocumentFragment>
+`;
+
+exports[`snapshot - loading state 1`] = `
+<DocumentFragment>
+  <p>
+    Loading...
+  </p>
+</DocumentFragment>
+`;
